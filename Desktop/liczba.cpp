@@ -14,6 +14,14 @@ bool czy_doskonala(int n) {
 int main() {
     int val;
     cin >> val;
+
+    // Logika z galezi 'wczytanie'
+    if (val <= 0) {
+        cout << "To nie jest dodatnia liczba naturalna" << endl;
+        return 0; 
+    }
+
+    // Logika z galezi 'sprawdzanie'
     if (czy_doskonala(val)) {
         cout << val << " jest liczba doskonala" << endl;
     } else {
